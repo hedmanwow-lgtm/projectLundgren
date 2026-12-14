@@ -1,0 +1,14 @@
+{
+    "name": "CSManager.Game",
+    "rootNamespace": "CSManager.Game",
+    "references": ["CSManager.Core"],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
